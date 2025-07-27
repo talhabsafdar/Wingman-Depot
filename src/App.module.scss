@@ -1,0 +1,13 @@
+@use './styles/mixins' as *;
+
+.container {
+  @include flexCenter;
+
+  &.box {
+    color: black;
+  }
+
+  &:hover {
+    background-color: green;
+  }
+}
