@@ -19,7 +19,7 @@
     align-items: center;
 }
 .leftUp {
-  article {
+  section {
     width: 21rem;
     margin-right: auto;
   }
@@ -43,7 +43,7 @@
     font-weight: 700;
     font-style: Bold;
   }
-  article {
+  section {
     width: 10rem;
     margin-right: auto;
   }
@@ -58,7 +58,7 @@
 
 .leftDownRight {
   background-color: v.$color-dark-gray;
-  color: white;
+  color: v.$color-white;
 }
 
 .right {
@@ -77,7 +77,7 @@
     line-height: 3.5rem;
     letter-spacing: 0%;
   }
-  article {
+  section {
     width: 22.5rem;
     margin-left: auto;
   }
