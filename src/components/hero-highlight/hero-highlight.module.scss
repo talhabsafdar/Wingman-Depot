@@ -1,16 +1,21 @@
 .container {
-//   background-color: #000000;
-background: linear-gradient(90.7deg, #211C24 0.64%, #000000 66.02%, #211C24 92.56%, #211C24 101%);
+  //   background-color: #000000;
+  background: linear-gradient(
+    90.7deg,
+    #211c24 0.64%,
+    #000000 66.02%,
+    #211c24 92.56%,
+    #211c24 101%
+  );
   color: #ffffff;
   padding-inline: 10rem;
   display: flex;
   justify-content: center;
   align-items: center;
-
 }
 .intro {
-    width: 44.621rem;
-    p {
+  width: 44.621rem;
+  p {
     opacity: 0.4;
     font-size: 1.125rem;
   }
