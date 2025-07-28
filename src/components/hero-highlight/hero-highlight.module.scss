@@ -1,3 +1,4 @@
+@use '../../styles/variables.scss' as v;
 .container {
   //   background-color: #000000;
   background: linear-gradient(
@@ -7,7 +8,7 @@
     #211c24 92.56%,
     #211c24 101%
   );
-  color: #ffffff;
+  color: v.$color-white;
   padding-inline: 10rem;
   display: flex;
   justify-content: center;
@@ -16,7 +17,7 @@
 .intro {
   width: 44.5rem;
   p {
-    opacity: 0.4;
+    color: v.$color-grey;
     font-size: 1.1rem;
   }
   h1 {

@@ -7,7 +7,7 @@
     font-size: 0.9rem;
     line-height: 1.5rem;
     letter-spacing: 0%;
-    color: v.$font-grey;
+    color: v.$color-grey;
   }
 }
 
@@ -53,16 +53,16 @@
 }
 
 .leftDownLeft {
-  background-color: v.$light-gray;
+  background-color: v.$color-light-gray;
 }
 
 .leftDownRight {
-  background-color: v.$dark-gray;
+  background-color: v.$color-dark-gray;
   color: white;
 }
 
 .right {
-    background-color: v.$light-gray;
+    background-color: v.$color-light-gray;
   h2 {
     font-weight: 100;
     // font-style: thin;
