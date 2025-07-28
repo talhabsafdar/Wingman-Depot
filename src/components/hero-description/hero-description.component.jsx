@@ -1,3 +1,5 @@
+import Button from '../../shared/button/button.componet';
+import { BUTTON_SIZE, BUTTON_TYPES } from '../../shared/button/core/button-types.constant';
 import styles from './hero-description.module.scss';
 const HeroDescription = () => {
     return (
@@ -36,6 +38,8 @@ const HeroDescription = () => {
                 <section>
                     <h2>F-35 Helmet <span>Visor Cover</span></h2>
                     <p>The new 15‑inch MacBook Air makes room for more of what you love with a spacious Liquid Retina display.</p>
+                    {/* TODO: ONCLICK FUNCTION TO BE ADDED*/}
+                    <Button title="Shop Now" size={BUTTON_SIZE.medium} type={BUTTON_TYPES.transparent_black}/>
                 </section>
                 <img src="/MacBook.png" alt="Visor Cover"/>
             </section>
