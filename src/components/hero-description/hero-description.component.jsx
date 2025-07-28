@@ -15,14 +15,14 @@ const HeroDescription = () => {
                 </section>
                 <section className={styles.container}>
                     {/* <p>Left Down</p> */}
-                    <section className={`${styles.box} ${styles.leftDown} ${styles.flexAlignCenter}`} style={{ backgroundColor: '#EDEDED' }}>
+                    <section className={`${styles.box} ${styles.leftDown} ${styles.flexAlignCenter} ${styles.leftDownLeft}`}>
                         <img src="/VisorCover.png" alt="Visor Cover" />
                         <article>
                         <h3>HMIT/JHMCS <br/><span>Visor Cover</span></h3>
                         <p>Computational audio. Listen, it's powerful</p>
                         </article>
                     </section>
-                    <section className={`${styles.box} ${styles.leftDown} ${styles.flexAlignCenter}`} style={{ backgroundColor: '#353535', color: '#ffffff' }}>
+                    <section className={`${styles.box} ${styles.leftDown} ${styles.flexAlignCenter} ${styles.leftDownRight}`}>
                         <img src="/tshirt.png" alt="tshirt" />
                         <article>
                         <h3>Flight Suit<br/><span>Crew-neck Tee’s</span></h3>
@@ -32,7 +32,7 @@ const HeroDescription = () => {
                 </section>
             </section>
             {/* Right Section */}
-            <section className={`${styles.box} ${styles.right} ${styles.flexAlignCenter}`} style={{ backgroundColor: '#EDEDED' }}>
+            <section className={`${styles.box} ${styles.right} ${styles.flexAlignCenter}`}>
                 <article>
                     <h2>F-35 Helmet <span>Visor Cover</span></h2>
                     <p>The new 15‑inch MacBook Air makes room for more of what you love with a spacious Liquid Retina display.</p>
