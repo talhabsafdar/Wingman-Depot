@@ -30,18 +30,38 @@ function NavigationBar() {
   return (
     <nav className={styles.wrapper}>
       <section className={styles.container}>
-        <section>
-          <img src='/wingman-depot-logo.svg' />
+        <section className={styles.sections}>
+          <img src='/wingman-depot-logo.svg' alt='Logo icon' />
         </section>
-        <section>
+        <section className={styles.sections}>
           <SearchBar />
         </section>
-        <section className={(styles.container, styles.nav_links)}>
+        <section
+          className={`${styles.container} ${styles.nav_links} ${styles.sections}`}
+        >
           {NAV_LINKS.map(item => (
-            <Link to={item.link}>{item.name}</Link>
+            <Link
+              key={item.name}
+              onClick={() => {
+                NAV_LINKS.forEach(link => {
+                  link.name === item.name
+                    ? (link.selected = true)
+                    : (link.selected = false)
+                })
+                console.log(NAV_LINKS)
+              }}
+              className={`${styles.nav_link} ${
+                item.selected ? styles.nav_link__selected : ''
+              }`}
+              to={item.link}
+            >
+              {item.name}
+            </Link>
           ))}
         </section>
-        <section>
+        <section
+          className={`${styles.container__cart__profile} ${styles.sections}`}
+        >
           <img src='/cart.svg' alt='cart icon' />
           <img src='/user.svg' alt='user profile icon' />
         </section>
