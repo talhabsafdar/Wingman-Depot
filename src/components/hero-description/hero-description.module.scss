@@ -13,11 +13,17 @@
 .box {
   width: 100%;
 }
-
+.flexAlignCenter {
+    display: flex;
+    align-items: center;
+}
 .leftUp {
-  // font-size: 3.0625rem;
   article {
     width: 21.125rem;
+    margin-right: auto;
+  }
+  img {
+    margin-right: auto;
   }
   h2 {
     font-size: 3.0625rem;
@@ -38,6 +44,10 @@
   }
   article {
     width: 10rem;
+    margin-right: auto;
+  }
+  img {
+    margin-right: auto;
   }
 }
 
@@ -58,5 +68,9 @@
   }
   article {
     width: 22.5rem;
+    margin-left: auto;
+  }
+  img {
+    margin-left: auto;
   }
 }
