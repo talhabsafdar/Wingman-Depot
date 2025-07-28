@@ -1,0 +1,22 @@
+.container {
+  background-color: #000000;
+  color: #ffffff;
+  padding-inline: 160px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.intro {
+    width: 714px;
+    p {
+    opacity: 0.4;
+    font-size: 18px;
+  }
+  h1 {
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 96px;
+    height: auto;
+    margin-block: 0px;
+  }
+}
