@@ -1,0 +1,62 @@
+.container {
+  display: flex;
+  p {
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 0.875rem;
+    line-height: 24px;
+    letter-spacing: 0%;
+    color: #909090;
+  }
+}
+
+.box {
+  width: 100%;
+}
+
+.leftUp {
+  // font-size: 3.0625rem;
+  article {
+    width: 21.125rem;
+  }
+  h2 {
+    font-size: 3.0625rem;
+    margin: 0px;
+  }
+}
+
+.leftDown {
+  h3 {
+    font-weight: 300;
+    font-style: normal;
+    font-size: 1.5625rem;
+    margin: 0rem;
+  }
+  span {
+    font-weight: 700;
+    font-style: Bold;
+  }
+  article {
+    width: 10rem;
+  }
+}
+
+.right {
+  h2 {
+    font-weight: 100;
+    // font-style: thin;
+    font-size: 62px;
+    line-height: 56px;
+    letter-spacing: 0%;
+  }
+  span {
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 64px;
+    line-height: 56px;
+    letter-spacing: 0%;
+  }
+  article {
+    width: 22.5rem;
+  }
+}
