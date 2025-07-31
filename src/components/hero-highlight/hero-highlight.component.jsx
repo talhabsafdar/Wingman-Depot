@@ -1,5 +1,7 @@
+import Button from "../../shared/button/button.componet";
+import { BUTTON_SIZE, BUTTON_TYPES } from "../../shared/button/core/button-types.constant";
 import styles from "./hero-highlight.module.scss";
-import { ShopNowBtn } from "../shop-now-btn/shop-now-btn.component";
+
 
 const HeroHighlight = () => {
   return (
@@ -10,7 +12,8 @@ const HeroHighlight = () => {
           <h1>The Wingman Depot</h1>
           <p>Created to change everything for the better. For war-fighters!</p>
         </section>
-        <ShopNowBtn />
+        {/* TODO: ONCLICK FUNCTION TO BE ADDED */}
+        <Button title="Shop Now" size={BUTTON_SIZE.medium} type={BUTTON_TYPES.transparent_white}/>
       </section>
       <img src="/pilot.png" alt="pilot" />
     </article>

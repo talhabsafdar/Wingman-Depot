@@ -23,6 +23,9 @@
     width: 21rem;
     margin-right: auto;
   }
+  p {
+    margin-block: 1rem;
+  }
   img {
     margin-right: auto;
   }
@@ -38,6 +41,9 @@
     font-style: normal;
     font-size: 1.5rem;
     margin: 0rem;
+  }
+  P {
+    margin-block: 0.5rem;
   }
   span {
     font-weight: 700;
@@ -69,6 +75,9 @@
     font-size: 3.875rem;
     line-height: 3.5rem;
     letter-spacing: 0%;
+  }
+  p {
+    margin-block: 24px;
   }
   span {
     font-weight: 500;
