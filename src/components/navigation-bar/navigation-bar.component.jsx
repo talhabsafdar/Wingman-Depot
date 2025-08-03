@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom'
 import SearchBar from '../../shared/search-bar/search-bar.component'
 
 import styles from './navigation-bar.module.scss'
+import { useState } from 'react'
 
 const NAV_LINKS = [
   {
@@ -11,22 +12,24 @@ const NAV_LINKS = [
   },
   {
     name: 'Shop',
-    link: '/',
+    link: '/shop',
     selected: false,
   },
   {
     name: 'About',
-    link: '/',
+    link: '/about',
     selected: false,
   },
   {
     name: 'Contact Us',
-    link: '/',
+    link: '/contact-us',
     selected: false,
   },
 ]
 
 function NavigationBar() {
+  let [state, setState] = useState(NAV_LINKS)
+
   return (
     <nav className={styles.wrapper}>
       <section className={styles.container}>
@@ -39,16 +42,15 @@ function NavigationBar() {
         <section
           className={`${styles.container} ${styles.nav_links} ${styles.sections}`}
         >
-          {NAV_LINKS.map(item => (
+          {state.map(item => (
             <Link
               key={item.name}
               onClick={() => {
-                NAV_LINKS.forEach(link => {
-                  link.name === item.name
-                    ? (link.selected = true)
-                    : (link.selected = false)
-                })
-                console.log(NAV_LINKS)
+                const updatedLinks = state.map(link => ({
+                  ...link,
+                  selected: link.name === item.name,
+                }))
+                setState(updatedLinks)
               }}
               className={`${styles.nav_link} ${
                 item.selected ? styles.nav_link__selected : ''
