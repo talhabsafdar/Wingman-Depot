@@ -1,5 +1,11 @@
+import Reviews from "../../components/reviews/reviews.component";
+
 function Home() {
-  return <div className=''>This is Home Route</div>
+  return (
+    <div className="">
+      <Reviews />
+    </div>
+  );
 }
 
-export default Home
+export default Home;
