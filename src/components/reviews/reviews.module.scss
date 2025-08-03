@@ -1,6 +1,8 @@
 .wrapper {
+  display: flex;
+  flex-direction: column;
   padding: 5.5rem 10rem;
-  gap: 10rem;
+  gap: 3rem;
 }
 
 .heading {
@@ -16,7 +18,8 @@
 .comment_input {
   width: 100%;
   padding: 1.5rem 1rem;
-  color: #979797;
-  border: 0.5px #CECECE solid;
+  color: black;
+  border: 0.5px #cecece solid;
   border-radius: 0.5rem;
+  outline: none;
 }
