@@ -1,0 +1,15 @@
+.container {
+  padding: 5rem 10rem;
+}
+
+.region_section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.5rem;
+}
+
+.icon {
+  transform: rotate(180deg);
+  padding-left: 1rem;
+}
