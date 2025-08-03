@@ -1,0 +1,33 @@
+@use '../../styles/variables.scss' as v;
+.container {
+  //   background-color: #000000;
+  background: linear-gradient(
+    90.7deg,
+    #211c24 0.64%,
+    #000000 66.02%,
+    #211c24 92.56%,
+    #211c24 101%
+  );
+  color: v.$color-white;
+  padding-inline: 10rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.intro {
+  width: 44.5rem;
+  p {
+    color: v.$color-grey;
+    font-size: 1.1rem;
+  }
+  h1 {
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 6rem;
+    height: auto;
+    margin-block: 0rem;
+  }
+}
+.textInfo {
+  margin-bottom: 1.5rem;
+}

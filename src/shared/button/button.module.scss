@@ -1,0 +1,50 @@
+@use '../../styles/variables' as v;
+
+.button {
+  border-radius: 0.4rem;
+  border-width: 1px;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.button_fill {
+  background-color: v.$color-black;
+  color: v.$color-white;
+  border-color: v.$color-black;
+}
+
+.button_transparent_black {
+  background-color: transparent;
+  color: v.$color-black;
+  border-color: v.$color-black;
+}
+
+.button_transparent_white {
+  background-color: transparent;
+  color: v.$color-white;
+  border-color: v.$color-white;
+}
+
+.small {
+  padding: 0.5rem;
+}
+
+.medium {
+  padding: 1rem 3.5rem;
+}
+
+.large {
+  padding: 0.75rem 4rem;
+}
+
+.extra_large {
+  padding: 1rem 4.5rem;
+}
+
+.checkout_nav_size {
+  padding: 1.5rem 5.3rem;
+}
+
+.checkout_size {
+  padding: 1rem 10.4rem;
+}

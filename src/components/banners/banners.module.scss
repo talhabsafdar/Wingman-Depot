@@ -1,0 +1,62 @@
+@use '../../styles/variables.scss' as v;
+.container {
+    display: flex;
+}
+
+.box {
+    width: 100%;
+    border: 1px solid v.$color-black;
+}
+
+.card {
+  width: 100%;
+
+  img {
+    width: 100%;
+    height: auto;
+    margin-bottom: 1rem;
+  }
+  display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.info {
+  margin-inline: 2rem;
+  padding-bottom: 3.5rem;
+
+  h2 {
+    font-weight: 300;
+    font-style: Light;
+    font-size: 2rem;
+    line-height: 3rem;
+    letter-spacing: 0%;
+    span {
+      font-weight: 400;
+      font-style: Regular;
+    }
+  }
+  p {
+    margin-block: 1rem;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 0.9rem;
+    line-height: 1.5rem;
+    letter-spacing: 0%;
+  }
+}
+
+.white {
+  background-color: v.$primary-background;
+  
+}
+.offWhite {
+  background-color: v.$color-off-white;
+}
+.lightGray {
+  background-color: v.$color-light-gray;
+}
+.darkGray {
+  background-color: v.$color-dark-gray;
+  color: white;
+}
