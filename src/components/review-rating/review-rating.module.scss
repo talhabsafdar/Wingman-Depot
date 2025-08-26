@@ -1,0 +1,57 @@
+.wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  height: 100%;
+  gap: 3.8rem;
+}
+
+.rating_number__container {
+  padding: 2rem;
+  // TODO: change the color to the variable
+  background-color: #fafafa;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.rating_number__heading {
+  font-weight: 500;
+  font-size: 3.5rem;
+  margin: 0;
+}
+
+.rating_number__p {
+  font-size: 1rem;
+  opacity: 30%;
+}
+
+.rating_summary__container {
+  display: flex;
+  flex-grow: 1;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.rating_summary__container_item {
+  display: flex;
+  align-items: center;
+  flex-grow: 1;
+  gap: 1rem;
+}
+
+.reating_summary__item_p {
+  width: 8rem;
+}
+
+.rating_progress {
+  height: 0.3rem;
+  background-color: #d9d9d9;
+  flex-grow: 1;
+}
+
+.rating_progress__done {
+  height: 0.3rem;
+  background-color: #ffb547;
+}
