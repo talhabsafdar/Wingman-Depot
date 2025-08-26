@@ -1,0 +1,25 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  padding: 5.5rem 10rem;
+  gap: 3rem;
+}
+
+.heading {
+  font-weight: 500;
+  font-size: 1.5rem;
+  margin: 0;
+}
+
+.comment_input__contianer {
+  width: 100%;
+}
+
+.comment_input {
+  width: 100%;
+  padding: 1.5rem 1rem;
+  color: black;
+  border: 0.5px #cecece solid;
+  border-radius: 0.5rem;
+  outline: none;
+}
