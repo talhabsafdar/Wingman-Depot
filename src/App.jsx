@@ -6,6 +6,7 @@ import Cart from './routes/cart/cart.route'
 import NavigationBar from './components/navigation-bar/navigation-bar.component'
 
 import './App.scss'
+import Footer from './components/footer/footer.component'
 
 function App() {
   return (
@@ -16,6 +17,7 @@ function App() {
         <Route path='/auth' Component={Auth} />
         <Route path='/cart' Component={Cart} />
       </Routes>
+      <Footer />
     </>
   )
 }
