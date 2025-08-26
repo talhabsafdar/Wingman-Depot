@@ -1,0 +1,90 @@
+* {
+  box-sizing: border-box;
+}
+
+.feature {
+  display: flex;
+  align-items: stretch;
+  height: 35rem;
+}
+
+.feature_left {
+  flex: 1 1 auto;
+  position: relative;
+ // min-height: 380px;
+}
+
+.bags_base {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.bag_overlay {
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 70%;
+  max-width: 45rem;
+  z-index: 5;
+  pointer-events: none;
+  transition: transform 300ms ease, filter 300ms ease;
+}
+
+.feature_right {
+  flex: 0 0 35%;
+  max-width: 35%;
+  height: auto;
+  padding: 4rem 3rem;
+  background: #e6e6e6;
+  color: #333;
+  border-radius: 0.37rem;
+  position: relative;
+  clip-path: polygon(35% 0, 100% 0, 100% 100%, 0% 100%);
+  //box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.feature_right h2 {
+  font-size: 2rem;
+  margin: 0 0 0,7rem;
+  font-weight: 700px;
+  padding-left: calc(45% + 1.25rem);
+}
+.lead {
+    
+  font-size: 0.9rem;
+  font-family: Poppins;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #666;
+
+ padding-left: calc(45% + 1.25rem);
+}
+.small {
+  font-size: 0.812rem;
+   font-size: 0.90rem;
+  font-family: Poppins;
+  margin-top: 1rem;
+  font-size: 1rem;
+  color: #777;
+  margin-bottom: 22px;
+  padding-left: calc(45% + 1.12rem);
+}
+.logo_name{
+     font-family:  Volkhov;
+     font-weight: 25rem;
+     
+}
+.points {
+  position: absolute;
+  top: 50%;               /* tweak to place vertically */
+  left: 50%;              /* tweak to place horizontally */
+  transform: translate(-50%, -50%); /* center exactly */
+  width: 57.5rem;             /* controls overlay size relative to container */
+  //max-width: 480px;
+  pointer-events: none;   /* allows clicks to pass through (optional) */
+  z-index: 10;
+  filter: drop-shadow(0 0.75rem 1.12rem rgba(0,0,0,0.12));
+  transition: transform .25s ease;
+}

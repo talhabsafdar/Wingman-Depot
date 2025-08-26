@@ -5,7 +5,7 @@ function RegionSection() {
   return (
     <article className={styles.container}>
       <section className={styles.region_section}>
-        <h3>Select Your Region</h3>
+        <h3 className={styles.header}>Select Your Region</h3>
         <div>
           <img className={styles.icon} src="/arrow.svg" alt="arrow icon" />
           <img src="/arrow.svg" alt="arrow icon" />
