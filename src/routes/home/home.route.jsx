@@ -20,16 +20,16 @@ function Home() {
   return <div className=''>
     <HeroHighlight />
     <HeroDescription />
-    <Banners />
+    {/* <Banners /> */}
     <RegionSection />
-
     <ProductSection />
+    <BegInfo />
 
 
     <ProductInfo/>
 
 
-    <BegInfo />
+    
 
     <Reviews />
 

@@ -7,6 +7,7 @@ import NavigationBar from './components/navigation-bar/navigation-bar.component'
 
 import './App.scss'
 import Footer from './components/footer/footer.component'
+import Checkout from './routes/checkout/checkout'
 
 function App() {
   return (
@@ -16,6 +17,7 @@ function App() {
         <Route index Component={Home} />
         <Route path='/auth' Component={Auth} />
         <Route path='/cart' Component={Cart} />
+        <Route path='/checkout' Component={Checkout} />
       </Routes>
       <Footer />
     </>

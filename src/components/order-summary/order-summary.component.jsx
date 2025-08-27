@@ -1,7 +1,9 @@
 import styles from './order-summary.module.scss';
 import Button from '../../shared/button/button.componet'
 import { BUTTON_SIZE, BUTTON_TYPES } from '../../shared/button/core/button-types.constant';
+import { useNavigate } from 'react-router-dom';
 const OrderSummary = () => {
+    const navigate = useNavigate();
     return (
         <section className={styles.mainContainer}>
             <h2>Order Summary</h2>
@@ -22,7 +24,7 @@ const OrderSummary = () => {
                     <p>Total</p>
                     <p>$2426</p>
                 </div>
-                <Button title="Shop Now" size={BUTTON_SIZE.checkoutSize} type={BUTTON_TYPES.fill}/>
+                <Button title="Shop Now" size={BUTTON_SIZE.checkoutSize} type={BUTTON_TYPES.fill} onClick={()=>navigate("/checkout")}/>
             </div>
         </section>
     )
