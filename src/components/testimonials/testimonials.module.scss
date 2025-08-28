@@ -1,6 +1,7 @@
 .testimonials{
-    margin-block: 5.5rem;
-    margin-inline: 10rem;
+    padding-block: 5.5rem;
+    padding-inline: 10rem;
+    background-color: #fafafa;
     h1{
         font-size: 1.5rem;
         font-weight: normal;
@@ -20,7 +21,7 @@
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     column-gap: 5.5rem;
-    row-gap: 1.5rem;
+    row-gap: 3.5rem;
 }
 
 .card{

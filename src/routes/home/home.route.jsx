@@ -26,8 +26,8 @@ function Home() {
     <RegionSection />
     <ProductSection />
     <BegInfo />
-    <ProductInfo/>
-    <Reviews />
+    {/* <ProductInfo/>
+    <Reviews /> */}
     <Testimonials />
     <Feature />
   </div>
