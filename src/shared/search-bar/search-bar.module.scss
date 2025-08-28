@@ -1,11 +1,10 @@
 .container {
   display: flex;
-  justify-content: space-around;
   align-items: center;
-
+  width: 23.25rem;
   background-color: #f5f5f5;
   border-radius: 0.5rem;
-  padding: 0 0.5rem;
+  padding-inline: 1rem;
 }
 
 .input {
