@@ -8,23 +8,23 @@ const OrderSummary = () => {
         <section className={styles.mainContainer}>
             <h2>Order Summary</h2>
             <div>
+                <div className={styles.PromoCode}>
+                    <p>Discount Code (If any)</p>
+                    <input type="text" placeholder='Code' />
+                </div>
                 <div className={styles.item}>
                     <p>5x Helmet Bag</p>
                     <p>$2347</p>
                 </div>
                 <div className={styles.tax}>
-                    <p>Estimated Tax</p>
-                    <p>$50</p>
-                </div>
-                <div className={styles.tax}>
-                    <p>Estimated shipping & Handling</p>
+                    <p>Shipping</p>
                     <p>$29</p>
                 </div>
                 <div className={styles.total}>
                     <p>Total</p>
                     <p>$2426</p>
                 </div>
-                <Button title="Shop Now" size={BUTTON_SIZE.checkoutSize} type={BUTTON_TYPES.fill} onClick={()=>navigate("/checkout")}/>
+                <Button title="Checkout" size={BUTTON_SIZE.checkoutSize} type={BUTTON_TYPES.fill} onClick={()=>navigate("/checkout")}/>
             </div>
         </section>
     )

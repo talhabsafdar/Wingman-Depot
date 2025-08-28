@@ -8,6 +8,7 @@ import NavigationBar from './components/navigation-bar/navigation-bar.component'
 import './App.scss'
 import Footer from './components/footer/footer.component'
 import Checkout from './routes/checkout/checkout'
+import About from './routes/about/about.route'
 
 function App() {
   return (
@@ -18,6 +19,7 @@ function App() {
         <Route path='/auth' Component={Auth} />
         <Route path='/cart' Component={Cart} />
         <Route path='/checkout' Component={Checkout} />
+        <Route path='/about' Component={About} />
       </Routes>
       <Footer />
     </>

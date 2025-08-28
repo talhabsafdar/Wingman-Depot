@@ -40,8 +40,10 @@
   }
 }
 .addressBox{
-    display: flex;
-    justify-content: space-between;
+    h3{
+      margin-top: 2rem;
+      margin-bottom: 0.5rem;
+    }
 }
 .amountBox {
   display: flex;
