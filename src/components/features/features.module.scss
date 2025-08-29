@@ -1,0 +1,22 @@
+.container {
+  width: 100%;
+  padding-block: 3rem;
+  display: flex;
+  justify-content: center;
+  gap: 1.25rem;
+  background-color: #ffffff;
+  h4 {
+    margin: 0rem;
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+    font-weight: normal;
+  }
+  p {
+    font-size: 0.875rem;
+    color: #888;
+  }
+}
+.flex {
+  display: flex;
+  gap: 0.625rem;
+}

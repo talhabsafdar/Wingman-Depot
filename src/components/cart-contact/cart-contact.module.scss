@@ -1,0 +1,27 @@
+.mainContainer{
+    h1{
+        font-size: 3rem;
+        font-weight: normal;
+        margin-bottom: 1.5rem;
+        margin-top: 2.5rem;
+    }
+    h2{
+        font-size: 1.5rem;
+        font-weight: normal;
+    }
+    p{
+        font-size: 1rem;
+        font-weight: normal;
+    }
+    input{
+        font-size: 1rem;
+        font-weight: normal;
+        padding: 1.5rem;
+        width: 100%;
+    }
+}
+.contactHeading{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
