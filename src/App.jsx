@@ -10,6 +10,7 @@ import About from './routes/about/about.route'
 import Contact from './routes/contact/contact.route'
 
 import './App.scss'
+import Signin from './components/signin/signin.component'
 
 
 function App() {
@@ -23,6 +24,7 @@ function App() {
         <Route path='/checkout' Component={Checkout} />
         <Route path='/about' Component={About} />
         <Route path='/contact-us' Component={Contact} />
+        <Route path='/signin' Component={Signin} />
       </Routes>
       <Footer />
     </>

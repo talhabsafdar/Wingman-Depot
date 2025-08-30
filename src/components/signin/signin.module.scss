@@ -1,0 +1,62 @@
+.mainContainer {
+  margin-block: 7.75rem;
+  margin-inline: 10rem;
+  display: flex;
+  align-items: center;
+  gap: 7rem;
+  h1 {
+    font-size: 3.5rem;
+    font-weight: normal;
+    margin: 0;
+    margin-bottom: 4rem;
+  }
+  h3 {
+    font-size: 1.25rem;
+    font-weight: normal;
+  }
+  input {
+    padding: 1.5rem;
+    font-size: 1rem;
+    width: 100%;
+  }
+}
+.googleBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  width: 100%;
+  padding: 0.5em;
+  background-color: transparent;
+  border: 1px solid black;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+}
+.form{
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+.image {
+  width: 40rem;
+}
+
+.or {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.line {
+  width: 2rem;
+  border: 1px solid black;
+}
+.buttons{
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    a{
+        text-align: right;
+    }
+}
