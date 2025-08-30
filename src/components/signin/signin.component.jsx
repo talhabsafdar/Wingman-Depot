@@ -16,7 +16,7 @@ const Signin = () => {
           <h3>Sign In To Wingman Depot</h3>
           <button className={styles.googleBtn}>
             <img src={GoogleIcon} alt="" />
-            Sign up with Google
+            Sign in with Google
           </button>
           <div className={styles.or}>
             <div className={styles.line}></div>
