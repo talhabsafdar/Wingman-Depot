@@ -1,4 +1,4 @@
-import { Route, Routes } from 'react-router-dom'
+import { Navigate, Route, Routes } from 'react-router-dom'
 
 import Home from './routes/home/home.route'
 import Auth from './routes/auth/auth.route'
@@ -9,25 +9,29 @@ import Checkout from './routes/checkout/checkout'
 import About from './routes/about/about.route'
 import Contact from './routes/contact/contact.route'
 
-import './App.scss'
 import Signin from './components/signin/signin.component'
 import Signup from './components/signup/signup.component'
-import Shop from './routes/shop/shop.route'
+
+import Product from './routes/product/product.route'
+
+import './App.scss'
+
 
 function App() {
   return (
     <>
       <NavigationBar />
       <Routes>
-        <Route index Component={Home} />
-        <Route path='/auth' Component={Auth} />
-        <Route path='/cart' Component={Cart} />
-        <Route path='/checkout' Component={Checkout} />
-        <Route path='/about' Component={About} />
-        <Route path='/contact-us' Component={Contact} />
-        <Route path='/signin' Component={Signin} />
-        <Route path='/signup' Component={Signup} />
-        <Route path='/shop' Component={Shop} />
+        <Route index element={<Navigate to='/home' replace />} />
+        <Route path='/home' element={<Home />} />
+        <Route path='/auth' element={<Auth />} />
+        <Route path='/shop' element={<Product />} />
+        <Route path='/cart' element={<Cart />} />
+        <Route path='/checkout' element={<Checkout />} />
+        <Route path='/about' element={<About />} />
+        <Route path='/contact-us' element={<Contact />} />
+        <Route path='/signin' element={<Signin />} />
+        <Route path='/signup' element={<Signup />} />
       </Routes>
       <Footer />
     </>

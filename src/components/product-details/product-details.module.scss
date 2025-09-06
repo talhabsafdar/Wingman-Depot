@@ -1,0 +1,39 @@
+.mainContainer{
+    padding-block: 5rem;
+    padding-inline: 10rem;
+    background-color: #FAFAFA;
+}
+.details{
+    background-color: #FFFFFF;
+    padding-block: 3rem;
+    padding-inline: 2.5rem;
+    border-radius: 0.5rem;
+}
+.detsilsText{
+    h1{
+        font-size: 1.5rem;
+        font-weight: normal;
+        margin: 0;
+        margin-bottom: 2rem;
+    }
+    p{
+        color: #9D9D9D;
+        font-size: 1rem;
+        margin-bottom: 2rem;
+    }
+}
+
+.whyUs{
+    h2{
+        font-size: 1.5rem;
+        font-weight: normal;
+        margin: 0;
+        margin-bottom: 1rem;
+    }
+    li{
+        padding-bottom: 0.5rem;
+        border-bottom: 1px solid #CDCDCD;
+        // color: #9D9D9D;
+        margin-bottom: 1.5rem;
+    }
+}
