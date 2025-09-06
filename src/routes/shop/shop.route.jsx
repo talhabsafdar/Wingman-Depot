@@ -1,7 +1,7 @@
-import ProductSection from '../../components/product-section/product-section.component'
+import ProductGrid from '../../components/product-grid/product-grid.component'
 
-const Shop = () => {
-  return <ProductSection />
-}
+function Shop() {
+  return <ProductGrid />
+
 
 export default Shop

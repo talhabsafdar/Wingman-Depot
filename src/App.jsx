@@ -11,10 +11,11 @@ import Contact from './routes/contact/contact.route'
 
 import Signin from './components/signin/signin.component'
 import Signup from './components/signup/signup.component'
+
 import Product from './routes/product/product.route'
 
 import './App.scss'
-import Shop from './routes/shop/shop.route'
+
 
 function App() {
   return (
@@ -24,7 +25,7 @@ function App() {
         <Route index element={<Navigate to='/home' replace />} />
         <Route path='/home' element={<Home />} />
         <Route path='/auth' element={<Auth />} />
-        <Route path='/shop' element={<Shop />} />
+        <Route path='/shop' element={<Product />} />
         <Route path='/cart' element={<Cart />} />
         <Route path='/checkout' element={<Checkout />} />
         <Route path='/about' element={<About />} />

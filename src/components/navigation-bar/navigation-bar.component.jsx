@@ -1,8 +1,10 @@
+
 import { Link, useNavigate, useLocation } from 'react-router-dom'
 import SearchBar from '../../shared/search-bar/search-bar.component'
 
 import styles from './navigation-bar.module.scss'
 import React, { useEffect, useState } from 'react'
+
 
 const NAV_LINKS = [
   {
@@ -28,6 +30,7 @@ const NAV_LINKS = [
 ]
 
 function NavigationBar() {
+
   const [state, setState] = useState(NAV_LINKS)
   const navigate = useNavigate()
   const location = useLocation()
@@ -45,6 +48,7 @@ function NavigationBar() {
     navigate('/signup')
   }
 
+
   return (
     <nav className={styles.wrapper}>
       <section className={styles.container}>
@@ -52,7 +56,7 @@ function NavigationBar() {
           <img src='/wingman-depot-logo.svg' alt='Logo icon' />
         </section>
         <section className={styles.sections}>
-          <SearchBar />
+          <SearchBar size='normal' />
         </section>
         <section
           className={`${styles.container} ${styles.nav_links} ${styles.sections}`}
@@ -60,6 +64,7 @@ function NavigationBar() {
           {state.map(item => (
             <Link
               key={item.name}
+
               // onClick={() => {
               //   const updatedLinks = state.map(link => ({
               //     ...link,
@@ -67,6 +72,7 @@ function NavigationBar() {
               //   }))
               //   setState(updatedLinks)
               // }}
+
               className={`${styles.nav_link} ${
                 item.selected ? styles.nav_link__selected : ''
               }`}
@@ -82,9 +88,11 @@ function NavigationBar() {
           <Link to='/cart'>
             <img src='/cart.svg' alt='cart icon' />
           </Link>
+
           <button onClick={handleProfileButton} className={styles.user_button}>
             <img src='/user.svg' alt='user profile icon' />
           </button>
+
         </section>
       </section>
     </nav>
