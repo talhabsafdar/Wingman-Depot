@@ -11,6 +11,7 @@ import Contact from './routes/contact/contact.route'
 
 import Signin from './components/signin/signin.component'
 import Signup from './components/signup/signup.component'
+import Product from './routes/product/product.route'
 
 import './App.scss'
 import Shop from './routes/shop/shop.route'
